@@ -9,10 +9,13 @@ package tag
 
 import (
 	"bytes"
+	"errors"
 	"io"
 	"testing"
 
 	"github.com/stretchr/testify/require"
+
+	"github.com/livekit/go-amf0"
 )
 
 func assertEqualAudioData(t *testing.T, expected *AudioData, payload []byte, actual *AudioData) {
@@ -174,6 +177,27 @@ func TestDecodeBrokenScriptData(t *testing.T) {
 	var scriptData ScriptData
 	err := DecodeScriptData(r, &scriptData)
 	require.EqualError(t, err, "failed to decode key: unexpected EOF")
+}
+
+func TestDecodeScriptDataNestingLimit(t *testing.T) {
+	nested := func(depth int) []byte {
+		var buf bytes.Buffer
+		require.Nil(t, amf0.NewEncoder(&buf).Encode("onMetaData"))
+		for i := 0; i < depth; i++ {
+			buf.Write([]byte{byte(amf0.MarkerEcmaArray), 0, 0, 0, 1, 0, 1, 'a'})
+		}
+		buf.WriteByte(byte(amf0.MarkerNull))
+		for i := 0; i < depth; i++ {
+			buf.Write([]byte{0, 0, byte(amf0.MarkerObjectEnd)})
+		}
+		return buf.Bytes()
+	}
+
+	var scriptData ScriptData
+	require.Nil(t, DecodeScriptData(bytes.NewReader(nested(amf0.MaxNestingDepth)), &scriptData))
+
+	err := DecodeScriptData(bytes.NewReader(nested(amf0.MaxNestingDepth+1)), &scriptData)
+	require.True(t, errors.Is(err, amf0.ErrNestingTooDeep), "got %v", err)
 }
 
 func TestDecodeScriptDataPartial(t *testing.T) {

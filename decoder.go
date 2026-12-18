@@ -13,7 +13,7 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/yutopp/go-flv/tag"
+	"github.com/livekit/go-flv/tag"
 )
 
 type Decoder struct {

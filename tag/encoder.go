@@ -13,7 +13,7 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/yutopp/go-amf0"
+	"github.com/livekit/go-amf0"
 )
 
 func EncodeFlvTag(w io.Writer, flvTag *FlvTag) error {

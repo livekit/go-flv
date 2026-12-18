@@ -12,7 +12,7 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/yutopp/go-amf0"
+	"github.com/livekit/go-amf0"
 )
 
 func DecodeFlvTag(r io.Reader, flvTag *FlvTag) (err error) {
