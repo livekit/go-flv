@@ -1,12 +1,10 @@
 # go-flv
 
-[![ci](https://github.com/yutopp/go-flv/workflows/ci/badge.svg)](https://github.com/yutopp/go-flv/actions?query=workflow%3Aci)
-[![codecov](https://codecov.io/gh/yutopp/go-flv/branch/master/graph/badge.svg?token=31FKbT3oBh)](https://codecov.io/gh/yutopp/go-flv)
-[![GoDoc](https://godoc.org/github.com/yutopp/go-flv?status.svg)](http://godoc.org/github.com/yutopp/go-flv)
-[![Go Report Card](https://goreportcard.com/badge/github.com/yutopp/go-flv)](https://goreportcard.com/report/github.com/yutopp/go-flv)
-[![license](https://img.shields.io/github/license/yutopp/go-flv.svg)](https://github.com/yutopp/go-flv/blob/master/LICENSE_1_0.txt)
+[![ci](https://github.com/livekit/go-flv/actions/workflows/ci.yml/badge.svg)](https://github.com/livekit/go-flv/actions/workflows/ci.yml)
+[![GoDoc](https://pkg.go.dev/badge/github.com/livekit/go-flv.svg)](https://pkg.go.dev/github.com/livekit/go-flv)
+[![license](https://img.shields.io/github/license/livekit/go-flv.svg)](https://github.com/livekit/go-flv/blob/master/LICENSE_1_0.txt)
 
-FLV decoder/encoder library written in Go.
+FLV decoder/encoder library written in Go, forked from [github.com/yutopp/go-flv](https://github.com/yutopp/go-flv). Script data is decoded with [github.com/livekit/go-amf0](https://github.com/livekit/go-amf0).
 
 - [x] decoder
   - [x] header
@@ -28,7 +26,7 @@ FLV decoder/encoder library written in Go.
 ## Installation
 
 ```
-go get github.com/yutopp/go-flv
+go get github.com/livekit/go-flv
 ```
 
 ## Examples

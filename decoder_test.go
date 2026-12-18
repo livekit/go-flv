@@ -13,7 +13,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/yutopp/go-flv/tag"
+	"github.com/livekit/go-flv/tag"
 )
 
 func TestDecodeSkipBrokenTag(t *testing.T) {

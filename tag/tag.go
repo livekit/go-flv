@@ -10,7 +10,7 @@ package tag
 import (
 	"io"
 
-	"github.com/yutopp/go-amf0"
+	"github.com/livekit/go-amf0"
 )
 
 // ========================================

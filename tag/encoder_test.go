@@ -13,7 +13,8 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/require"
-	"github.com/yutopp/go-amf0"
+
+	"github.com/livekit/go-amf0"
 )
 
 func TestEncodeFlvTagCommon(t *testing.T) {
