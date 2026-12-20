@@ -1,7 +1,7 @@
 github.com/davecgh/go-spew v1.1.0 h1:ZDRjVQ15GmhC3fiQ8ni8+OwkZQO4DARzQgrnXU1Liz8=
 github.com/davecgh/go-spew v1.1.0/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
-github.com/livekit/go-amf0 v0.0.0-20261217183135-5234efebd5ca h1:bVKDLyC6F3Fvue81XmBCvVRoYwvNolmrsJ4vOxHVXHw=
-github.com/livekit/go-amf0 v0.0.0-20261217183135-5234efebd5ca/go.mod h1:ffxd540fugLfpChfrNGND4enqCHaNnM4U8aMB7IO4Lc=
+github.com/livekit/go-amf0 v0.0.0-20261218165118-0898994c9f28 h1:9k3VL+Lv6xDRcG9SiCsL18DdOSoUC6IiPrLZcmYPtDk=
+github.com/livekit/go-amf0 v0.0.0-20261218165118-0898994c9f28/go.mod h1:ffxd540fugLfpChfrNGND4enqCHaNnM4U8aMB7IO4Lc=
 github.com/pmezard/go-difflib v1.0.0 h1:4DBwDE0NGyQoBHbLQYPwSUPoCMWR5BEzIk/f1lZbAQM=
 github.com/pmezard/go-difflib v1.0.0/go.mod h1:iKH77koFhYxTK1pcRnkKkqfTogsbg7gZNVY4sRDYZ/4=
 github.com/stretchr/testify v1.2.2 h1:bSDNvY7ZPG5RlJ8otE/7V6gMiyenm9RtJ7IUVIAoJ1w=
